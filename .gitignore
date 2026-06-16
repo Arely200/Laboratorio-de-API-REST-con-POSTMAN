@@ -1,0 +1,13 @@
+# Actividad 0: Blindaje de Credenciales
+# NUNCA subir este archivo al repositorio
+.env
+
+# Dependencias de Composer (se reinstalan con: composer install)
+/vendor/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
